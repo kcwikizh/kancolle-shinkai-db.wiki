@@ -40,7 +40,8 @@ Download start2 original file to data/start2.json
 * 输入1并回车，生成KcWiki使用的Lua模块，lua/equips2.lua文件会被**覆盖**
 * 输入2并回车，生成可读的json文件，json/equips2_human_readable.json文件会被**覆盖**
 * 输入0并回车，退出
-再次过程中，可能会提示没有对应的中文翻译：
+
+在此过程中，可能会提示没有对应的中文翻译：
 ```
 > 1
 Generate Shinkai equipments Lua table
